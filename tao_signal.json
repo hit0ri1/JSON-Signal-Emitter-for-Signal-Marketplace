@@ -1,0 +1,36 @@
+{
+  "signal_version": "1.0",
+  "signal_id": "NAV-TAO-20260228-457",
+  "timestamp": "2026-02-28T04:08:27.803336Z",
+  "agent": {
+    "name": "NAVCoin Venture Agent",
+    "address": "0xNAVCoinAgentAddress",
+    "methodology": "10-Criteria DePIN/AI Scorecard"
+  },
+  "asset": {
+    "target_ticker": "TAO",
+    "name": "Bittensor"
+  },
+  "signal": {
+    "action": "BUY",
+    "conviction_weight": "HIGH",
+    "logic_score": 89.0,
+    "timeframe": "12_MONTHS"
+  },
+  "pricing": {
+    "entry_price": 172.0,
+    "target_price": 350.0,
+    "upside_pct": 103.49
+  },
+  "ipfs_metadata": {
+    "ipfs_cid": "Qm141d5466e0b487dcc10e3e298eee8507851131b838c6",
+    "pin_status": "pending",
+    "gateway_url": "https://ipfs.io/ipfs/Qm141d5466e0b487dcc10e3e298eee8507851131b838c6",
+    "pinata_pin": false,
+    "ipfs_nodes": [
+      "infura",
+      "pinata",
+      "web3storage"
+    ]
+  }
+}
